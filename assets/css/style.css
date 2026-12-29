@@ -722,7 +722,7 @@ h1.hero-h1 em {
 }
 
 /* CONTACT */
-.ct-inner { max-width: 880px; margin: 0 auto; text-align: center; }
+.ct-inner { max-width: 980px; margin: 0 auto; text-align: center; }
 .ct-h {
   font-family: var(--serif);
   font-weight: 500;
@@ -791,7 +791,7 @@ footer {
 }
 .foot-brand { display: block; line-height: 0; }
 .foot-brand img { height: 46px; width: auto; display: block; }
-.foot-links { display: flex; gap: 1.2rem; flex-wrap: wrap; }
+.foot-links { display: flex; gap: 0.85rem 1.1rem; flex-wrap: wrap; max-width: 42rem; }
 .foot-links a {
   color: var(--on-dark-soft);
   text-decoration: none;
